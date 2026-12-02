@@ -2915,6 +2915,7 @@
 .. _`振出`: https://ygocdb.com/card/name/振出
 .. _`捕食惑星`: https://ygocdb.com/card/name/捕食惑星
 .. _`捕食植物`: https://ygocdb.com/?search=捕食植物
+.. _`捕食植物 凤梨食虫谷精游走鲸`: https://ygocdb.com/card/name/%E6%8D%95%E9%A3%9F%E6%A4%8D%E7%89%A9%20%E5%87%A4%E6%A2%A8%E9%A3%9F%E8%99%AB%E8%B0%B7%E7%B2%BE%E6%B8%B8%E8%B5%B0%E9%B2%B8
 .. _`捕食植物 土瓶草蟾蜍`: https://ygocdb.com/card/name/捕食植物%20土瓶草蟾蜍
 .. _`捕食植物 奇美拉大花草`: https://ygocdb.com/card/name/捕食植物%20奇美拉大花草
 .. _`捕食植物 海鳝猪笼草`: https://ygocdb.com/card/name/捕食植物%20海鳝猪笼草
@@ -3776,6 +3777,7 @@
 .. _`死狱乡的凶剧`: https://ygocdb.com/card/name/死狱乡的凶剧
 .. _`死狱乡的大导剧神`: https://ygocdb.com/card/name/死狱乡的大导剧神
 .. _`死狱乡的导化 阿鲁伯`: https://ygocdb.com/card/name/死狱乡的导化%20阿鲁伯
+.. _`死王 巫妖大君`: https://ygocdb.com/card/name/%E6%AD%BB%E7%8E%8B%20%E5%B7%AB%E5%A6%96%E5%A4%A7%E5%90%9B
 .. _`死界王战 赫尔女王`: https://ygocdb.com/card/name/死界王战%20赫尔女王
 .. _`死皇帝之陵墓`: https://ygocdb.com/card/name/死皇帝之陵墓
 .. _`死眼之传灵-普绪科蓬波斯`: https://ygocdb.com/card/name/死眼之传灵-普绪科蓬波斯
