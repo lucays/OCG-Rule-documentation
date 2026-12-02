@@ -70,6 +70,20 @@ When the user hands over a batch that contains **only** mail entries (a `faq.txt
 - If effect text is quoted with `『』`, nested `「」` or `《》` inside that quoted effect text must **not** be wrapped with `` ` `` and `_`.
 - Outside quoted effect text, card names should continue to use the repository's normal RST markup such as `「\`卡名\`_」`.
 
+## Answer shape: state the rule, not the question's list
+
+When a Q enumerates cases as (A)(B)(C)(D)…, do **not** answer item by item. Collapse them into one compact verdict:
+
+- Lead with the general rule that decides every case (`必须…（另1只可以是…）`), then give only the boundary combinations that fail (`不能只…，也不能只…`).
+- No `（A）…（B）…` numbering, no `以下各组…能否…：` lead-in, no restating the question's options.
+- Drop the trailing reasoning when it merely restates card text or repeats the verdict. Keep a one-sentence reason only if the conclusion cannot be derived from the card text, or if two similar-looking cases diverge.
+- Keep the scenario setup from the Q intact (do not compress away conditions), but write the whole Q/A as one line. Never split one conclusion across many lines.
+- Only list cases individually (`；`-joined, still one line, still no numbering) when they are genuinely unrelated and cannot be reduced to one rule.
+
+Example (11/22 「天下独步之大义贼」×「灵魂交错」):
+
+> 这个状况下上级召唤「天下独步之大义贼」的场合，必须解放包含了「裁决之龙」在内的2只怪兽（另1只可以是「惩戒之龙」或者手卡的怪兽）；不能只解放「惩戒之龙」和手卡的1只怪兽，也不能只解放手卡的2只怪兽。
+
 ## Punctuation: `、` (顿号) vs `，` (逗号)
 
 Japanese `、` does **two different jobs**. Translating it mechanically as Chinese `、` is the single most frequent defect in this repository.

@@ -308,6 +308,7 @@
 .. _`不运的爆弹`: https://ygocdb.com/card/name/不运的爆弹
 .. _`与宇宙的交信`: https://ygocdb.com/card/name/与宇宙的交信
 .. _`与神之假身的接触`: https://ygocdb.com/card/name/与神之假身的接触
+.. _`世坏同心`: https://ygocdb.com/card/name/%E4%B8%96%E5%9D%8F%E5%90%8C%E5%BF%83
 .. _`世海龙 西兰提斯`: https://ygocdb.com/card/name/世海龙%20西兰提斯
 .. _`世界不灭`: https://ygocdb.com/card/name/世界不灭
 .. _`世界恐龙摔跤`: https://ygocdb.com/card/name/世界恐龙摔跤
@@ -444,6 +445,7 @@
 .. _`代码枪管龙`: https://ygocdb.com/card/name/代码枪管龙
 .. _`代码生成员`: https://ygocdb.com/card/name/代码生成员
 .. _`代码破坏者·病毒剑士`: https://ygocdb.com/card/name/代码破坏者·病毒剑士
+.. _`代行者`: https://ygocdb.com/?search=代行者
 .. _`仪式之钟`: https://ygocdb.com/card/name/仪式之钟
 .. _`仪式的事前准备`: https://ygocdb.com/card/name/仪式的事前准备
 .. _`仪式的供物`: https://ygocdb.com/card/name/仪式的供物
@@ -2652,6 +2654,7 @@
 .. _`恐乐园的死配人 ＜A丑角＞`: https://ygocdb.com/card/name/恐乐园的死配人%20＜A丑角＞
 .. _`恐吓爪牙族`: https://ygocdb.com/?search=恐吓爪牙族
 .. _`恐吓爪牙族·特莱希哈特`: https://ygocdb.com/card/name/恐吓爪牙族·特莱希哈特
+.. _`恐吓爪牙族·莱希哈特`: https://ygocdb.com/card/name/%E6%81%90%E5%90%93%E7%88%AA%E7%89%99%E6%97%8F%C2%B7%E8%8E%B1%E5%B8%8C%E5%93%88%E7%89%B9
 .. _`恐吓爪牙族·莱特哈特`: https://ygocdb.com/card/name/恐吓爪牙族·莱特哈特
 .. _`恐吓爪牙族型俱舍怒威族`: https://ygocdb.com/card/name/恐吓爪牙族型俱舍怒威族
 .. _`恐啡肽狂龙`: https://ygocdb.com/?search=恐啡肽狂龙
@@ -3449,6 +3452,7 @@
 .. _`未界域的尼斯水怪`: https://ygocdb.com/card/name/未界域的尼斯水怪
 .. _`未界域的槌子蛇`: https://ygocdb.com/card/name/未界域的槌子蛇
 .. _`未眠之城的『盈彩月夜』`: https://ygocdb.com/card/name/未眠之城的『盈彩月夜』
+.. _`末那愚子族·里姆哈特`: https://ygocdb.com/card/name/%E6%9C%AB%E9%82%A3%E6%84%9A%E5%AD%90%E6%97%8F%C2%B7%E9%87%8C%E5%A7%86%E5%93%88%E7%89%B9
 .. _`本性暴露`: https://ygocdb.com/card/name/本性暴露
 .. _`朱光之宣告者`: https://ygocdb.com/card/name/朱光之宣告者
 .. _`朱罗纪伶盗龙`: https://ygocdb.com/card/name/朱罗纪伶盗龙
@@ -4501,6 +4505,7 @@
 .. _`珠泪哀歌族·小美人鱼`: https://ygocdb.com/card/name/珠泪哀歌族·小美人鱼
 .. _`珠泪哀歌族·梅洛人鱼`: https://ygocdb.com/card/name/珠泪哀歌族·梅洛人鱼
 .. _`珠泪哀歌族·水仙女人鱼`: https://ygocdb.com/card/name/珠泪哀歌族·水仙女人鱼
+.. _`珠泪哀歌族·雷诺哈特`: https://ygocdb.com/card/name/%E7%8F%A0%E6%B3%AA%E5%93%80%E6%AD%8C%E6%97%8F%C2%B7%E9%9B%B7%E8%AF%BA%E5%93%88%E7%89%B9
 .. _`珠泪哀歌族·鲁莎卡人鱼`: https://ygocdb.com/card/name/珠泪哀歌族·鲁莎卡人鱼
 .. _`珠玉兽-运算主龙`: https://ygocdb.com/card/name/珠玉兽-运算主龙
 .. _`球体时限炸弹`: https://ygocdb.com/card/name/球体时限炸弹

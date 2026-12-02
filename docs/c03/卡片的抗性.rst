@@ -173,16 +173,18 @@
    .. note:: 详见\ :ref:`持续取对象`\ 。
 
 | 记述『自己·对方不能攻击宣言』『不用○○怪兽不能攻击宣言』『只能用1只怪兽攻击』的效果不影响怪兽，即使不受影响的怪兽，也不能攻击宣言。
+| 记述『不用○○怪兽不能攻击』的文本只在是『不用那只怪兽不能攻击』的状况影响怪兽，此处『○○怪兽』是一类怪兽的状况都不影响怪兽。
 | 记述『（自己·对方）怪兽不能攻击』或者仅记述『怪兽不能攻击宣言』的效果影响怪兽，如果不受影响，就可以攻击。
 | 其他文本需要再按具体含义判断。
 | 例：
-| 「`威吓之咆哮`_」的效果适用中，不受影响的怪兽不能攻击。
+| 「`威吓之咆哮`_」的效果适用中，不受影响的怪兽不能攻击。\ `18/12/8 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=4&cid=6278&request_locale=ja>`__
 | 「`恐龙摔跤手·摔跤暴龙王`_」③效果适用后，对方要攻击的场合必须先用对象怪兽，不受影响也不能先攻击。\ `18/7/13 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=4&cid=13928&request_locale=ja>`__
 | 「`No.67 平行骰子天堂锤手`_」的①效果适用后，不受影响的怪兽也不能攻击。\ `18/5/24 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=4&cid=13824&request_locale=ja>`__
 | 「`召唤兽 卡利古拉`_」的效果适用中，已经用1只怪兽攻击过后，不受影响的怪兽也不能攻击。\ `17/3/24 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=20234&keyword=&tag=-1&request_locale=ja>`__
 | 「`No.26 次元孔路 绕道章鱼`_」的①效果适用后，用不受影响的怪兽攻击的场合，那只怪兽的攻击不会变成直接攻击；用其他怪兽攻击的场合，之后不受影响的怪兽也不能攻击。\ `22/12/30 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22641&keyword=&tag=-1&request_locale=ja>`__
 | 对「`苦痛的回廊`_」的效果适用中的怪兽发动「`禁忌的圣枪`_」，则那个怪兽不再无效，可以攻击。回合结束后又回到无效且不能攻击的状态。\ `17/3/24 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=9799&request_locale=ja>`__
 | 记述『自己不用那只怪兽不能攻击』的「`圣像骑士的再集结`_」②效果发动后，不受影响的怪兽仍然可以攻击。\ `18/4/13 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=4&cid=13771&request_locale=ja>`__
+| 记述『自己不用「亚马逊」怪兽不能攻击』的「`亚马逊战士长`_」②效果发动后，不受影响的怪兽也不能攻击。\ `22/5/21 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=4&cid=17612&request_locale=ja>`__
 
 .. attention::
 
