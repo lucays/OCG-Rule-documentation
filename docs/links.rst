@@ -1537,6 +1537,7 @@
 .. _`地中族邪界兽·阿尔褐帘骸`: https://ygocdb.com/card/name/地中族邪界兽·阿尔褐帘骸
 .. _`地中族邪界兽的潜伏`: https://ygocdb.com/card/name/地中族邪界兽的潜伏
 .. _`地中族邪界妖魔`: https://ygocdb.com/card/name/地中族邪界妖魔
+.. _`地中界 香巴拉`: https://ygocdb.com/card/name/地中界%20香巴拉
 .. _`地中界的灾厄`: https://ygocdb.com/card/name/地中界的灾厄
 .. _`地久神-碳素灵`: https://ygocdb.com/card/name/地久神-碳素灵
 .. _`地割`: https://ygocdb.com/card/name/地割
@@ -3832,6 +3833,7 @@
 .. _`水晶机巧-量子白晶`: https://ygocdb.com/card/name/水晶机巧-量子白晶
 .. _`水晶机巧-量子红雀白晶`: https://ygocdb.com/card/name/水晶机巧-量子红雀白晶
 .. _`水晶机巧冲击`: https://ygocdb.com/card/name/水晶机巧冲击
+.. _`水晶机巧包体`: https://ygocdb.com/card/name/水晶机巧包体
 .. _`水晶机巧晶簇`: https://ygocdb.com/card/name/水晶机巧晶簇
 .. _`水晶翼同调龙`: https://ygocdb.com/card/name/水晶翼同调龙
 .. _`水晶蔷薇`: https://ygocdb.com/card/name/水晶蔷薇
@@ -3909,6 +3911,7 @@
 .. _`治安战警队原点`: https://ygocdb.com/card/name/%E6%B2%BB%E5%AE%89%E6%88%98%E8%AD%A6%E9%98%9F%E5%8E%9F%E7%82%B9
 .. _`治安战警队多世界排序`: https://ygocdb.com/card/name/%E6%B2%BB%E5%AE%89%E6%88%98%E8%AD%A6%E9%98%9F%E5%A4%9A%E4%B8%96%E7%95%8C%E6%8E%92%E5%BA%8F
 .. _`治安战警队样本`: https://ygocdb.com/card/name/治安战警队样本
+.. _`治安战警队桥头堡`: https://ygocdb.com/card/name/治安战警队桥头堡
 .. _`治安战警队追缉`: https://ygocdb.com/card/name/治安战警队追缉
 .. _`沼地的泥龙王`: https://ygocdb.com/card/name/沼地的泥龙王
 .. _`沼地的魔神王`: https://ygocdb.com/card/name/沼地的魔神王
@@ -4693,6 +4696,7 @@
 .. _`白森林的幻妖`: https://ygocdb.com/card/name/白森林的幻妖
 .. _`白森林的莉泽特`: https://ygocdb.com/card/name/白森林的莉泽特
 .. _`白森林的阿斯忒瑞亚`: https://ygocdb.com/card/name/白森林的阿斯忒瑞亚
+.. _`白森林的魔女`: https://ygocdb.com/card/name/白森林的魔女
 .. _`白森林的魔性 濡血蝠`: https://ygocdb.com/card/name/白森林的魔性%20濡血蝠
 .. _`白绵毛衍生物`: https://ygocdb.com/?search=白绵毛衍生物
 .. _`白翼之魔术师`: https://ygocdb.com/card/name/白翼之魔术师
@@ -4718,6 +4722,7 @@
 .. _`白骨王`: https://ygocdb.com/card/name/白骨王
 .. _`白骨王子`: https://ygocdb.com/card/name/白骨王子
 .. _`白骨道领主`: https://ygocdb.com/card/name/白骨道领主
+.. _`白鸦`: https://ygocdb.com/?search=白鸦
 .. _`白鸦的幽深森林`: https://ygocdb.com/card/name/白鸦的幽深森林
 .. _`白鸦魔女的幻姿`: https://ygocdb.com/card/name/白鸦魔女的幻姿
 .. _`白龙之落胤`: https://ygocdb.com/card/name/白龙之落胤
@@ -4816,6 +4821,7 @@
 .. _`真红眼溯刻龙`: https://ygocdb.com/card/name/真红眼溯刻龙
 .. _`真红眼烧灭`: https://ygocdb.com/card/name/真红眼烧灭
 .. _`真红眼融合`: https://ygocdb.com/card/name/真红眼融合
+.. _`真红眼超越黑龙`: https://ygocdb.com/card/name/真红眼超越黑龙
 .. _`真红眼钢炎龙`: https://ygocdb.com/card/name/真红眼钢炎龙
 .. _`真红眼钢爪龙`: https://ygocdb.com/card/name/真红眼钢爪龙
 .. _`真红眼铁骑士-基亚·弗里德`: https://ygocdb.com/card/name/真红眼铁骑士-基亚·弗里德
@@ -5381,6 +5387,7 @@
 .. _`肃声的祈祷者 理`: https://ygocdb.com/card/name/肃声的祈祷者%20理
 .. _`肃声的龙贤圣 始龙`: https://ygocdb.com/card/name/肃声的龙贤圣%20始龙
 .. _`肃声的龙贤姬 萨菲拉`: https://ygocdb.com/card/name/肃声的龙贤姬%20萨菲拉
+.. _`肆世坏-恐惧世界`: https://ygocdb.com/card/name/肆世坏-恐惧世界
 .. _`肆世坏的双牙`: https://ygocdb.com/card/name/肆世坏的双牙
 .. _`肥大化`: https://ygocdb.com/card/name/肥大化
 .. _`背信圣徒 森厄狼母`: https://ygocdb.com/card/name/背信圣徒%20森厄狼母
@@ -5743,6 +5750,7 @@
 .. _`豪雨之结界像`: https://ygocdb.com/card/name/豪雨之结界像
 .. _`贤石炼金师`: https://ygocdb.com/card/name/贤石炼金师
 .. _`贤者之石-萨巴希尔`: https://ygocdb.com/card/name/贤者之石-萨巴希尔
+.. _`贤者的书简`: https://ygocdb.com/card/name/贤者的书简
 .. _`贤者的圣杯`: https://ygocdb.com/card/name/贤者的圣杯
 .. _`贤者的宝石`: https://ygocdb.com/card/name/贤者的宝石
 .. _`贪婪类星体`: https://ygocdb.com/card/name/贪婪类星体
@@ -6969,6 +6977,7 @@
 .. _`龙剑士 光辉星·灵摆`: https://ygocdb.com/card/name/龙剑士%20光辉星·灵摆
 .. _`龙剑士 点火烈·凤凰`: https://ygocdb.com/card/name/龙剑士%20点火烈·凤凰
 .. _`龙华`: https://ygocdb.com/?search=龙华
+.. _`龙呼双搏`: https://ygocdb.com/card/name/龙呼双搏
 .. _`龙呼相争`: https://ygocdb.com/card/name/龙呼相争
 .. _`龙复活狂奏`: https://ygocdb.com/card/name/龙复活狂奏
 .. _`龙大神`: https://ygocdb.com/card/name/龙大神
