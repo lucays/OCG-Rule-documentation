@@ -531,8 +531,12 @@
    | 「`弧叛逆超量龙`_」以外的场上的怪兽的原本攻击力都是0时，不能发动「`弧叛逆超量龙`_」的②效果。
    | 「`弧叛逆超量龙`_」的②效果处理时，场上不存在其他怪兽，或者只存在原本攻击力是0的怪兽时，无效的处理也不适用。只适用『这个效果的发动后，直到回合结束时自己不用这张卡不能攻击宣言』。
    | 不能以原本攻击力0的怪兽为对象发动「`廷达魔三角之猎犬`_」「`黄金荣耀-星马狮利昂`_」的记述是『攻撃力はそのモンスターの元々の攻撃力分アップ』的①效果。
+   | 和攻击力0的对方怪兽进行战斗时，不能发动「`武神器-都牟刈`_」的记述是『その戦闘を行う自分のモンスターの攻撃力はダメージステップ終了時まで、戦闘を行う相手モンスターの攻撃力分アップ』的①效果。\ `14/9/13 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=4&cid=11199&request_locale=ja>`__
+   | 不能以墓地攻击力0的连接怪兽为对象发动「`交叉调试瓢虫`_」的记述是『その戦闘を行う自分のモンスターの攻撃力はターン終了時まで対象のモンスターの攻撃力分アップし』的②效果。\ `22/12/30 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22608&keyword=&tag=-1&request_locale=ja>`__
    | 不能以墓地攻击力0或？的怪兽为对象发动「`先史遗产 维摩那`_」的记述是『攻撃力はターン終了時まで、対象の墓地のモンスターの攻撃力の半分アップ』的①效果。\ `22/12/30 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=4&cid=16233&request_locale=ja>`__
    | 「`迪亚邦德之核`_」自身攻击力是0的场合，不能发动记述是『そのモンスターの攻撃力はターン終了時まで、このカードの攻撃力分ダウンする』的①效果。\ `17/3/24 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=20348&keyword=&tag=-1&request_locale=ja>`__
+
+   .. attention:: 特别地，可以取攻击力0的怪兽为对象发动「`霸王紫龙 异色眼猛毒龙`_」的①效果。\ `22/4/9 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=4&cid=13131&request_locale=ja>`__\ 也可以取攻击力0的X怪兽为对象发动「`混沌No.69 纹章死神 沌徽`_」的②效果。\ `21/5/13 <https://yugioh-wiki.net/index.php?%A1%D4%A3%C3%A3%CE%A3%EF.%A3%B6%A3%B9%20%CC%E6%BE%CF%BB%E0%BF%C0%A5%AB%A5%AA%A5%B9%A1%A6%A5%AA%A5%D6%A1%A6%A5%A2%A1%BC%A5%E0%A5%BA%A1%D5#faq>`__
 
    -  | 『A+攻击力上升/下降○○数值』的效果，『○○数值』是0的场合，这部分处理不适用，但这个效果不一定不能发动。
       | 例：

@@ -408,6 +408,7 @@
 .. _`交叉搬运员`: https://ygocdb.com/card/name/交叉搬运员
 .. _`交叉攻击`: https://ygocdb.com/card/name/交叉攻击
 .. _`交叉看守员`: https://ygocdb.com/card/name/交叉看守员
+.. _`交叉调试瓢虫`: https://ygocdb.com/card/name/交叉调试瓢虫
 .. _`交叉路小走鹃`: https://ygocdb.com/card/name/交叉路小走鹃
 .. _`交换祭司`: https://ygocdb.com/card/name/交换祭司
 .. _`交织绵羊`: https://ygocdb.com/card/name/交织绵羊
@@ -3715,6 +3716,7 @@
 .. _`武神决战`: https://ygocdb.com/card/name/武神决战
 .. _`武神器-羽羽斩`: https://ygocdb.com/card/name/武神器-羽羽斩
 .. _`武神器-边津`: https://ygocdb.com/card/name/武神器-边津
+.. _`武神器-都牟刈`: https://ygocdb.com/card/name/武神器-都牟刈
 .. _`武神姬-天照`: https://ygocdb.com/card/name/武神姬-天照
 .. _`武神姬-淡岛`: https://ygocdb.com/card/name/武神姬-淡岛
 .. _`武神帝-月读`: https://ygocdb.com/card/name/武神帝-月读
