@@ -675,6 +675,7 @@
 .. _`光神化`: https://ygocdb.com/card/name/光神化
 .. _`光神机-樱火`: https://ygocdb.com/card/name/光神机-樱火
 .. _`光神机-轰龙`: https://ygocdb.com/card/name/光神机-轰龙
+.. _`光翼之龙`: https://ygocdb.com/card/name/光翼之龙
 .. _`光芒冲击`: https://ygocdb.com/card/name/光芒冲击
 .. _`光虫基盘`: https://ygocdb.com/card/name/光虫基盘
 .. _`光辉终结龙`: https://ygocdb.com/card/name/光辉终结龙
@@ -1076,6 +1077,7 @@
 .. _`半龙女仆的整理`: https://ygocdb.com/card/name/半龙女仆的整理
 .. _`半龙女仆的更衣`: https://ygocdb.com/card/name/半龙女仆的更衣
 .. _`半龙女仆的送行`: https://ygocdb.com/card/name/半龙女仆的送行
+.. _`华丽的三面镜`: https://ygocdb.com/card/name/华丽的三面镜
 .. _`华丽的鹰身女郎`: https://ygocdb.com/card/name/华丽的鹰身女郎
 .. _`华丽金星`: https://ygocdb.com/card/name/华丽金星
 .. _`协助摆位★味美喵！`: https://ygocdb.com/card/name/协助摆位★味美喵！
@@ -3752,6 +3754,7 @@
 .. _`死之四星瓢虫`: https://ygocdb.com/card/name/死之四星瓢虫
 .. _`死之宣告`: https://ygocdb.com/card/name/死之宣告
 .. _`死之演算盘`: https://ygocdb.com/card/name/死之演算盘
+.. _`死之魔术箱`: https://ygocdb.com/card/name/死之魔术箱
 .. _`死亡乌贼`: https://ygocdb.com/card/name/死亡乌贼
 .. _`死亡女王恶魔`: https://ygocdb.com/card/name/死亡女王恶魔
 .. _`死亡帝王龙`: https://ygocdb.com/?search=死亡帝王龙
@@ -6004,6 +6007,7 @@
 .. _`连锁破坏`: https://ygocdb.com/card/name/连锁破坏
 .. _`连锁素材`: https://ygocdb.com/card/name/连锁素材
 .. _`连锁除外`: https://ygocdb.com/card/name/连锁除外
+.. _`迪亚贝尔的友爱`: https://ygocdb.com/card/name/迪亚贝尔的友爱
 .. _`迪亚邦德之核`: https://ygocdb.com/card/name/迪亚邦德之核
 .. _`迫近的机械`: https://ygocdb.com/card/name/迫近的机械
 .. _`迷你化`: https://ygocdb.com/card/name/迷你化
@@ -6253,6 +6257,7 @@
 .. _`闪刀姬-魁奈`: https://ygocdb.com/card/name/闪刀姬-魁奈
 .. _`闪刀姬=零露`: https://ygocdb.com/card/name/闪刀姬=零露
 .. _`闪刀姬衍生物`: https://ygocdb.com/?search=闪刀姬衍生物
+.. _`闪刀术式-剪斗交刃`: https://ygocdb.com/card/name/闪刀术式-剪斗交刃
 .. _`闪刀术式-妨害波纹`: https://ygocdb.com/card/name/闪刀术式-妨害波纹
 .. _`闪刀术式-烈火再燃`: https://ygocdb.com/card/name/闪刀术式-烈火再燃
 .. _`闪刀术式-爆风偏向`: https://ygocdb.com/card/name/闪刀术式-爆风偏向
