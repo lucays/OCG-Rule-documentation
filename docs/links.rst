@@ -1477,6 +1477,7 @@
 .. _`圣光之梦魔镜`: https://ygocdb.com/card/name/圣光之梦魔镜
 .. _`圣兽 塞勒凯特`: https://ygocdb.com/card/name/圣兽%20塞勒凯特
 .. _`圣刻神龙-九神龙`: https://ygocdb.com/card/name/圣刻神龙-九神龙
+.. _`圣刻龙-半龙努特`: https://ygocdb.com/card/name/圣刻龙-半龙努特
 .. _`圣刻龙-泰芙龙`: https://ygocdb.com/card/name/圣刻龙-泰芙龙
 .. _`圣刻龙王-阿图姆龙王`: https://ygocdb.com/card/name/圣刻龙王-阿图姆龙王
 .. _`圣剑`: https://ygocdb.com/?search=圣剑
@@ -1525,6 +1526,7 @@
 .. _`圣骑士与圣剑的巨城`: https://ygocdb.com/card/name/圣骑士与圣剑的巨城
 .. _`圣骑士王 阿托利斯`: https://ygocdb.com/card/name/圣骑士王%20阿托利斯
 .. _`圣魔之少女 阿耳特弥斯`: https://ygocdb.com/card/name/圣魔之少女%20阿耳特弥斯
+.. _`圣魔之贤王 恩底弥翁`: https://ygocdb.com/card/name/圣魔之贤王%20恩底弥翁
 .. _`地下牢的徊神`: https://ygocdb.com/card/name/地下牢的徊神
 .. _`地中族`: https://ygocdb.com/?search=地中族
 .. _`地中族妖魔`: https://ygocdb.com/?search=地中族妖魔
@@ -3388,6 +3390,7 @@
 .. _`暴君恐龙融合`: https://ygocdb.com/card/name/暴君恐龙融合
 .. _`暴君海王星`: https://ygocdb.com/card/name/暴君海王星
 .. _`暴君爆风龙`: https://ygocdb.com/card/name/暴君爆风龙
+.. _`暴君的威压`: https://ygocdb.com/card/name/暴君的威压
 .. _`暴君的暴力`: https://ygocdb.com/card/name/暴君的暴力
 .. _`暴君的暴言`: https://ygocdb.com/card/name/暴君的暴言
 .. _`暴君翼`: https://ygocdb.com/card/name/暴君翼
@@ -3396,6 +3399,7 @@
 .. _`暴走魔法阵`: https://ygocdb.com/card/name/暴走魔法阵
 .. _`暴风小僧`: https://ygocdb.com/card/name/暴风小僧
 .. _`暴风龙防人`: https://ygocdb.com/card/name/暴风龙防人
+.. _`曲奇饼猫★味美喵奖品`: https://ygocdb.com/card/name/曲奇饼猫★味美喵奖品
 .. _`曲奇饼猫☆味美喵`: https://ygocdb.com/card/name/曲奇饼猫☆味美喵
 .. _`曲芸之魔术师`: https://ygocdb.com/card/name/曲芸之魔术师
 .. _`更新干扰员`: https://ygocdb.com/card/name/更新干扰员
@@ -3706,6 +3710,7 @@
 .. _`武力军奏`: https://ygocdb.com/card/name/武力军奏
 .. _`武力解除`: https://ygocdb.com/card/name/武力解除
 .. _`武器呼唤`: https://ygocdb.com/card/name/武器呼唤
+.. _`武器库整理`: https://ygocdb.com/card/name/武器库整理
 .. _`武器手套`: https://ygocdb.com/card/name/武器手套
 .. _`武器洞`: https://ygocdb.com/card/name/武器洞
 .. _`武斗圆舞`: https://ygocdb.com/card/name/武斗圆舞
@@ -4733,6 +4738,7 @@
 .. _`白龙之落胤`: https://ygocdb.com/card/name/白龙之落胤
 .. _`白龙忍者`: https://ygocdb.com/card/name/白龙忍者
 .. _`白龙的威光`: https://ygocdb.com/card/name/白龙的威光
+.. _`百兽之圣像骑士`: https://ygocdb.com/card/name/百兽之圣像骑士
 .. _`百兽王 贝希摩斯`: https://ygocdb.com/card/name/百兽王%20贝希摩斯
 .. _`百年龙`: https://ygocdb.com/card/name/百年龙
 .. _`百景战都 金发姑娘城`: https://ygocdb.com/card/name/百景战都%20金发姑娘城
@@ -5060,6 +5066,7 @@
 .. _`禁采令地精灵`: https://ygocdb.com/card/name/禁采令地精灵
 .. _`福悲喜`: https://ygocdb.com/card/name/福悲喜
 .. _`离世召人偶`: https://ygocdb.com/card/name/离世召人偶
+.. _`科多莫小龙`: https://ygocdb.com/card/name/科多莫小龙
 .. _`科技属`: https://ygocdb.com/?search=科技属
 .. _`科技属 互换蜻蜓`: https://ygocdb.com/card/name/科技属%20互换蜻蜓
 .. _`科技属 刃枪手`: https://ygocdb.com/card/name/科技属%20刃枪手
@@ -6671,6 +6678,7 @@
 .. _`魔妖变生`: https://ygocdb.com/card/name/魔妖变生
 .. _`魔妖游行`: https://ygocdb.com/card/name/魔妖游行
 .. _`魔宫的贿赂`: https://ygocdb.com/card/name/魔宫的贿赂
+.. _`魔导之圣像骑士`: https://ygocdb.com/card/name/魔导之圣像骑士
 .. _`魔导书`: https://ygocdb.com/?search=魔导书
 .. _`魔导书库 科瑞森`: https://ygocdb.com/card/name/魔导书库%20科瑞森
 .. _`魔导书库 苏雷`: https://ygocdb.com/card/name/魔导书库%20苏雷
