@@ -6448,6 +6448,7 @@
 .. _`霸王眷龙 光辉亚龙`: https://ygocdb.com/card/name/霸王眷龙%20光辉亚龙
 .. _`霸王眷龙 凶饿毒`: https://ygocdb.com/card/name/霸王眷龙%20凶饿毒
 .. _`霸王眷龙 幻透翼`: https://ygocdb.com/card/name/霸王眷龙%20幻透翼
+.. _`霸王眷龙 异色眼`: https://ygocdb.com/card/name/霸王眷龙%20异色眼
 .. _`霸王眷龙 暗黑亚龙`: https://ygocdb.com/card/name/霸王眷龙%20暗黑亚龙
 .. _`霸王紫龙 异色眼猛毒龙`: https://ygocdb.com/card/name/霸王紫龙%20异色眼猛毒龙
 .. _`霸王门 无限`: https://ygocdb.com/card/name/霸王门%20无限
