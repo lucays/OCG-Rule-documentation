@@ -288,7 +288,7 @@ def git_operations(commit_message: str) -> None:
 
 
 def main(commit_message: str) -> None:
-    process_all('dev')
+    process_all('dev') 
     write_global_links()
     write_card_words_dict()
     git_operations(commit_message)

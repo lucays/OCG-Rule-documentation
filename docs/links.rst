@@ -379,6 +379,7 @@
 .. _`亚马逊`: https://ygocdb.com/?search=亚马逊
 .. _`亚马逊剑士`: https://ygocdb.com/card/name/亚马逊剑士
 .. _`亚马逊圣战士`: https://ygocdb.com/card/name/亚马逊圣战士
+.. _`亚马逊女帝王`: https://ygocdb.com/card/name/亚马逊女帝王
 .. _`亚马逊女王`: https://ygocdb.com/card/name/亚马逊女王
 .. _`亚马逊宠物仔虎`: https://ygocdb.com/card/name/亚马逊宠物仔虎
 .. _`亚马逊宠物虎`: https://ygocdb.com/card/name/亚马逊宠物虎
