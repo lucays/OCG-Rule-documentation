@@ -111,6 +111,7 @@
 .. _`No.32 海咬龙 鲨龙兽`: https://ygocdb.com/card/name/No.32%20海咬龙%20鲨龙兽
 .. _`No.35 极饿捕鸟蛛`: https://ygocdb.com/card/name/No.35%20极饿捕鸟蛛
 .. _`No.38 希望魁龙 银河巨神`: https://ygocdb.com/card/name/No.38%20希望魁龙%20银河巨神
+.. _`No.39 光之使者 希望皇 霍普`: https://ygocdb.com/card/name/No.39%20光之使者%20希望皇%20霍普
 .. _`No.39 希望皇 彼端超霍普`: https://ygocdb.com/card/name/No.39%20希望皇%20彼端超霍普
 .. _`No.39 希望皇 霍普`: https://ygocdb.com/?search=No.39
 .. _`No.39 希望皇 霍普·升腾`: https://ygocdb.com/card/name/No.39%20希望皇%20霍普·升腾
@@ -377,6 +378,7 @@
 .. _`亚空间物质传送装置`: https://ygocdb.com/card/name/亚空间物质传送装置
 .. _`亚空间物质回送装置`: https://ygocdb.com/card/name/亚空间物质回送装置
 .. _`亚马逊`: https://ygocdb.com/?search=亚马逊
+.. _`亚马逊剑圣`: https://ygocdb.com/card/name/亚马逊剑圣
 .. _`亚马逊剑士`: https://ygocdb.com/card/name/亚马逊剑士
 .. _`亚马逊圣战士`: https://ygocdb.com/card/name/亚马逊圣战士
 .. _`亚马逊女帝王`: https://ygocdb.com/card/name/亚马逊女帝王
@@ -1020,6 +1022,7 @@
 .. _`北极天熊五倍线充能`: https://ygocdb.com/card/name/北极天熊五倍线充能
 .. _`北极天熊出发`: https://ygocdb.com/card/name/北极天熊出发
 .. _`北极天熊北斗星`: https://ygocdb.com/card/name/北极天熊北斗星
+.. _`北极天熊滑行`: https://ygocdb.com/card/name/北极天熊滑行
 .. _`北极天熊辐射`: https://ygocdb.com/card/name/北极天熊辐射
 .. _`十二兽`: https://ygocdb.com/?search=十二兽
 .. _`十二兽 狗环`: https://ygocdb.com/card/name/十二兽%20狗环
@@ -2183,6 +2186,7 @@
 .. _`巨龙振翅`: https://ygocdb.com/card/name/巨龙振翅
 .. _`巳剑`: https://ygocdb.com/?search=巳剑
 .. _`巳剑之尊 佐士`: https://ygocdb.com/card/name/巳剑之尊%20佐士
+.. _`巳剑之尊 草那艺`: https://ygocdb.com/card/name/巳剑之尊%20草那艺
 .. _`巳剑之皇子 小碓`: https://ygocdb.com/card/name/巳剑之皇子%20小碓
 .. _`巳剑之神镜`: https://ygocdb.com/card/name/巳剑之神镜
 .. _`巳剑劝请`: https://ygocdb.com/card/name/巳剑劝请
@@ -2392,6 +2396,7 @@
 .. _`廷达魔三角的德劳内三角化`: https://ygocdb.com/card/name/廷达魔三角的德劳内三角化
 .. _`开辟之骑士`: https://ygocdb.com/card/name/开辟之骑士
 .. _`异响鸣之异神-光耀天使`: https://ygocdb.com/card/name/异响鸣之异神-光耀天使
+.. _`异响鸣之神异-风暴恶魔`: https://ygocdb.com/card/name/异响鸣之神异-风暴恶魔
 .. _`异响鸣的不调和`: https://ygocdb.com/card/name/异响鸣的不调和
 .. _`异响鸣的倒水`: https://ygocdb.com/card/name/异响鸣的倒水
 .. _`异响鸣的调律`: https://ygocdb.com/card/name/异响鸣的调律
@@ -3430,6 +3435,7 @@
 .. _`月光舞香姬`: https://ygocdb.com/card/name/%E6%9C%88%E5%85%89%E8%88%9E%E9%A6%99%E5%A7%AC
 .. _`月光苍猫`: https://ygocdb.com/card/name/月光苍猫
 .. _`月光轮回舞踊`: https://ygocdb.com/card/name/月光轮回舞踊
+.. _`月光金狮子`: https://ygocdb.com/card/name/月光金狮子
 .. _`月光银狗`: https://ygocdb.com/card/name/月光银狗
 .. _`月光黄鼬`: https://ygocdb.com/card/name/月光黄鼬
 .. _`月华龙 黑蔷薇`: https://ygocdb.com/card/name/月华龙%20黑蔷薇
@@ -5396,6 +5402,7 @@
 .. _`联合攻击`: https://ygocdb.com/card/name/联合攻击
 .. _`聚集的祈愿`: https://ygocdb.com/card/name/聚集的祈愿
 .. _`肃声之威光`: https://ygocdb.com/card/name/肃声之威光
+.. _`肃声之祝福`: https://ygocdb.com/card/name/肃声之祝福
 .. _`肃声的守护者`: https://ygocdb.com/card/name/肃声的守护者
 .. _`肃声的祈祷者 理`: https://ygocdb.com/card/name/肃声的祈祷者%20理
 .. _`肃声的龙贤圣 始龙`: https://ygocdb.com/card/name/肃声的龙贤圣%20始龙
@@ -6402,6 +6409,7 @@
 .. _`雷帝神`: https://ygocdb.com/card/name/雷帝神
 .. _`雷火沸动`: https://ygocdb.com/?search=雷火沸动
 .. _`雷火沸动交界机`: https://ygocdb.com/card/name/雷火沸动交界机
+.. _`雷火沸动机插电`: https://ygocdb.com/card/name/雷火沸动机插电
 .. _`雷火沸动死旋爆震机`: https://ygocdb.com/card/name/雷火沸动死旋爆震机
 .. _`雷火沸动质量驱动器`: https://ygocdb.com/card/name/雷火沸动质量驱动器
 .. _`雷火沸动霍尔洞推进器`: https://ygocdb.com/card/name/雷火沸动霍尔洞推进器
@@ -6567,6 +6575,7 @@
 .. _`高等宝玉兽 红玉兽`: https://ygocdb.com/card/name/高等宝玉兽%20红玉兽
 .. _`高等暗黑结界`: https://ygocdb.com/card/name/高等暗黑结界
 .. _`高等纹章术`: https://ygocdb.com/card/name/高等纹章术
+.. _`高速咏唱`: https://ygocdb.com/card/name/高速咏唱
 .. _`高速战士`: https://ygocdb.com/card/name/高速战士
 .. _`高速率抽卡`: https://ygocdb.com/card/name/高速率抽卡
 .. _`高速疾行机人 GOM枪`: https://ygocdb.com/card/name/高速疾行机人%20GOM枪
@@ -6843,8 +6852,10 @@
 .. _`鲜花骑士`: https://ygocdb.com/card/name/鲜花骑士
 .. _`鲨鱼要塞`: https://ygocdb.com/card/name/鲨鱼要塞
 .. _`鳞粉蛾`: https://ygocdb.com/card/name/鳞粉蛾
+.. _`鸟铳士 卡斯泰尔`: https://ygocdb.com/card/name/鸟铳士%20卡斯泰尔
 .. _`鹰身`: https://ygocdb.com/?search=鹰身
 .. _`鹰身先知`: https://ygocdb.com/card/name/鹰身先知
+.. _`鹰身女妖与亚马逊 -罗刹之阵-`: https://ygocdb.com/card/name/鹰身女妖与亚马逊%20-罗刹之阵-
 .. _`鹰身女妖的羽毛吹雪`: https://ygocdb.com/card/name/鹰身女妖的羽毛吹雪
 .. _`鹰身女妖的羽毛扫`: https://ygocdb.com/card/name/鹰身女妖的羽毛扫
 .. _`鹰身女王`: https://ygocdb.com/card/name/鹰身女王
@@ -6977,6 +6988,7 @@
 .. _`齿轮齿轮齿轮`: https://ygocdb.com/card/name/齿轮齿轮齿轮
 .. _`齿轮齿轮齿轮 X巨人`: https://ygocdb.com/card/name/齿轮齿轮齿轮%20X巨人
 .. _`龙之宝珠`: https://ygocdb.com/card/name/龙之宝珠
+.. _`龙之宝球`: https://ygocdb.com/card/name/龙之宝球
 .. _`龙之影光`: https://ygocdb.com/card/name/龙之影光
 .. _`龙之支配者`: https://ygocdb.com/card/name/龙之支配者
 .. _`龙之支配者-龙之独裁者-`: https://ygocdb.com/card/name/龙之支配者-龙之独裁者-
@@ -7056,6 +7068,7 @@
 .. _`龙魂之幻泉`: https://ygocdb.com/card/name/龙魂之幻泉
 .. _`龙魔女-龙之守护者-`: https://ygocdb.com/card/name/龙魔女-龙之守护者-
 .. _`龙魔导守护者`: https://ygocdb.com/card/name/龙魔导守护者
+.. _`龙魔导降灵师`: https://ygocdb.com/card/name/龙魔导降灵师
 .. _`龙魔导骑士 黑魔术师`: https://ygocdb.com/card/name/龙魔导骑士%20黑魔术师
 .. _`龙魔王`: https://ygocdb.com/?search=龙魔王
 .. _`龙魔道骑士 盖亚`: https://ygocdb.com/card/name/龙魔道骑士%20盖亚

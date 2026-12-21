@@ -1221,7 +1221,7 @@ wiki:
 | 「`嘣床`_」发动之际，可以指定没有使用的EX怪兽区域。这个效果处理完之后，那个EX怪兽区域有怪兽特殊召唤的场合，「`嘣床`_」的②效果会发动。\ `19/7/12 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22719&keyword=&tag=-1&request_locale=ja>`__
 | 「`嘣床`_」的②效果处理时，指定的怪兽区域没有怪兽存在的场合，这个效果不适用，自身也不会回到手卡。\ `19/7/12 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22720&keyword=&tag=-1&request_locale=ja>`__
 | 和「`仪式魔人 解放者`_」类似，「`I：P百变莱娜`_」的②效果记述的『对方』指的是连接召唤怪兽的玩家来看的对方。连接召唤的怪兽控制权被对方用「`精神操作`_」夺取的场合，仍然不会被对方（发动「`精神操作`_」的玩家）的效果破坏。\ `19/7/12 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22734&keyword=&tag=-1&request_locale=ja>`__
-| 「`格式弹涂鱼`_」适用①效果当作「`海晶少女 水晶心`_」来作为素材把「`海晶少女`_」怪兽连接召唤的场合，也会适用「`海晶少女的斗海`_」的①效果。\ `19/7/12 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22731&keyword=&tag=-1&request_locale=ja>`__
+| 「`格式弹涂鱼`_」适用①效果当作「`海晶少女 水晶心`_」来作为素材把「`海晶少女`_」怪兽连接召唤的场合，也会适用「`海晶少女的斗海`_」的②效果。\ `19/7/12 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22731&keyword=&tag=-1&request_locale=ja>`__
 | 「`恩惠之风`_」可以取墓地的融合怪兽等为对象发动效果，这个场合对象怪兽回到额外卡组，仍然恢复500基本分。\ `19/7/12 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22723&keyword=&tag=-1&request_locale=ja>`__
 | 「`破械神 罗寂刹`_」的①效果可以选择不受效果影响的怪兽，结果不会进行连接召唤。\ `19/7/12 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22738&keyword=&tag=-1&request_locale=ja>`__
 | 「`时空银河螺旋`_」的效果处理时，对象怪兽变成里侧表示的场合，直到回合结束时『不会被战斗破坏』仍然适用，『不受自身以外的卡的效果影响』不适用。\ `19/7/12 <https://www.db.yugioh-card.com/yugiohdb/faq_search.action?ope=5&fid=22724&keyword=&tag=-1&request_locale=ja>`__
