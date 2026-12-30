@@ -61,6 +61,7 @@
 .. _`DNA移植手术`: https://ygocdb.com/card/name/DNA移植手术
 .. _`E-HERO`: https://ygocdb.com/?search=E-HERO
 .. _`E-紧急呼唤`: https://ygocdb.com/card/name/E-紧急呼唤
+.. _`EM：P猫型手雷`: https://ygocdb.com/card/name/EM：P猫型手雷
 .. _`EN切换`: https://ygocdb.com/card/name/EN切换
 .. _`EN波动`: https://ygocdb.com/card/name/EN波动
 .. _`E紧急！`: https://ygocdb.com/card/name/E紧急！
@@ -756,6 +757,7 @@
 .. _`兰卡之虫惑魔`: https://ygocdb.com/card/name/兰卡之虫惑魔
 .. _`共命之翼 迦楼罗`: https://ygocdb.com/card/name/共命之翼%20迦楼罗
 .. _`共有精神世界`: https://ygocdb.com/card/name/共有精神世界
+.. _`共鸣的振动`: https://ygocdb.com/card/name/共鸣的振动
 .. _`共鸣者`: https://ygocdb.com/?search=共鸣者
 .. _`兴奋童话动物家族`: https://ygocdb.com/card/name/兴奋童话动物家族
 .. _`典当的魔物账簿`: https://ygocdb.com/card/name/典当的魔物账簿
@@ -1297,9 +1299,11 @@
 .. _`召唤魔术-「剑」`: https://ygocdb.com/card/name/召唤魔术-「剑」
 .. _`召唤魔术-「杯」`: https://ygocdb.com/card/name/召唤魔术-「杯」
 .. _`召煌女 五型查询姬`: https://ygocdb.com/card/name/召煌女%20五型查询姬
+.. _`召雷弹`: https://ygocdb.com/card/name/召雷弹
 .. _`可变机兽 炮手龙`: https://ygocdb.com/card/name/可变机兽%20炮手龙
 .. _`台风`: https://ygocdb.com/card/name/台风
 .. _`右手持盾左手持剑`: https://ygocdb.com/card/name/右手持盾左手持剑
+.. _`右手鲨`: https://ygocdb.com/card/name/右手鲨
 .. _`右起子`: https://ygocdb.com/card/name/右起子
 .. _`合乘`: https://ygocdb.com/card/name/合乘
 .. _`合体魔神-门之守护神`: https://ygocdb.com/card/name/合体魔神-门之守护神
@@ -1949,6 +1953,7 @@
 .. _`娱乐伙伴 迅雷犀牛`: https://ygocdb.com/card/name/娱乐伙伴%20迅雷犀牛
 .. _`娱乐伙伴 逗乐家`: https://ygocdb.com/card/name/娱乐伙伴%20逗乐家
 .. _`娱乐伙伴 铜锣野猫`: https://ygocdb.com/card/name/娱乐伙伴%20铜锣野猫
+.. _`娱乐伙伴 银爪狼`: https://ygocdb.com/card/name/娱乐伙伴%20银爪狼
 .. _`娱乐伙伴 降落驼`: https://ygocdb.com/card/name/娱乐伙伴%20降落驼
 .. _`娱乐伙伴 雨衣山羊`: https://ygocdb.com/card/name/娱乐伙伴%20雨衣山羊
 .. _`娱乐伙伴 鞭子蛇`: https://ygocdb.com/card/name/娱乐伙伴%20鞭子蛇
@@ -3163,6 +3168,7 @@
 .. _`时空转生`: https://ygocdb.com/card/name/时空转生
 .. _`时空银河支配者`: https://ygocdb.com/card/name/时空银河支配者
 .. _`时空银河螺旋`: https://ygocdb.com/card/name/时空银河螺旋
+.. _`时空锁`: https://ygocdb.com/card/name/时空锁
 .. _`时花之贤者`: https://ygocdb.com/card/name/时花之贤者
 .. _`时读之魔术师`: https://ygocdb.com/card/name/时读之魔术师
 .. _`时钟翼龙`: https://ygocdb.com/card/name/时钟翼龙
@@ -3172,6 +3178,7 @@
 .. _`时间次元洞会馆`: https://ygocdb.com/card/name/时间次元洞会馆
 .. _`时间流`: https://ygocdb.com/card/name/时间流
 .. _`时间潜行者`: https://ygocdb.com/?search=时间潜行者
+.. _`时间潜行者·双条盒驱动员`: https://ygocdb.com/card/name/时间潜行者·双条盒驱动员
 .. _`时间潜行者·恒动上链员`: https://ygocdb.com/card/name/时间潜行者·恒动上链员
 .. _`时间潜行者·表盘修复师`: https://ygocdb.com/card/name/时间潜行者·表盘修复师
 .. _`时间潜行者停秒`: https://ygocdb.com/card/name/时间潜行者停秒
@@ -3981,6 +3988,7 @@
 .. _`浮幽樱`: https://ygocdb.com/card/name/浮幽樱
 .. _`海`: https://ygocdb.com/card/name/海
 .. _`海上打捞`: https://ygocdb.com/card/name/海上打捞
+.. _`海善龙`: https://ygocdb.com/card/name/海善龙
 .. _`海晶少女`: https://ygocdb.com/?search=海晶少女
 .. _`海晶少女 冠尾斗鱼`: https://ygocdb.com/card/name/海晶少女%20冠尾斗鱼
 .. _`海晶少女 大泡堡礁`: https://ygocdb.com/card/name/海晶少女%20大泡堡礁
@@ -4558,6 +4566,7 @@
 .. _`电力军曹`: https://ygocdb.com/card/name/电力军曹
 .. _`电动刃虫`: https://ygocdb.com/card/name/电动刃虫
 .. _`电子`: https://ygocdb.com/?search=电子
+.. _`电子三足龙`: https://ygocdb.com/card/name/电子三足龙
 .. _`电子世界蛇`: https://ygocdb.com/card/name/电子世界蛇
 .. _`电子光虫-散热器蜣螂`: https://ygocdb.com/card/name/电子光虫-散热器蜣螂
 .. _`电子光虫-核心菜粉蝶`: https://ygocdb.com/card/name/电子光虫-核心菜粉蝶
@@ -5334,6 +5343,7 @@
 .. _`绝火之龙神 巴赫拉姆`: https://ygocdb.com/card/name/绝火之龙神%20巴赫拉姆
 .. _`绝神鸟 斯摩夫`: https://ygocdb.com/card/name/绝神鸟%20斯摩夫
 .. _`统合秘异三变联体`: https://ygocdb.com/card/name/统合秘异三变联体
+.. _`绯之异解△奈落迦`: https://ygocdb.com/card/name/绯之异解△奈落迦
 .. _`绯色之王`: https://ygocdb.com/card/name/绯色之王
 .. _`维舍斯-阿修特罗德`: https://ygocdb.com/card/name/维舍斯-阿修特罗德
 .. _`维萨斯-斯塔弗罗斯特`: https://ygocdb.com/card/name/维萨斯-斯塔弗罗斯特
@@ -7031,6 +7041,7 @@
 .. _`龙穴之魔术师`: https://ygocdb.com/card/name/龙穴之魔术师
 .. _`龙绝兰`: https://ygocdb.com/card/name/龙绝兰
 .. _`龙胆花鳞虫`: https://ygocdb.com/card/name/龙胆花鳞虫
+.. _`龙脉之魔术师`: https://ygocdb.com/card/name/龙脉之魔术师
 .. _`龙落亲`: https://ygocdb.com/card/name/龙落亲
 .. _`龙血公 吸血鬼`: https://ygocdb.com/card/name/龙血公%20吸血鬼
 .. _`龙装合体 龙王霍普雷`: https://ygocdb.com/card/name/龙装合体%20龙王霍普雷
